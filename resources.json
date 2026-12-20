@@ -1,0 +1,22 @@
+[
+  {
+    "name": "VisionCamera",
+    "url": "https://react-native-vision-camera.com/",
+    "reason": "Use a custom scanner when the host can supply native permissions."
+  },
+  {
+    "name": "Expo Camera",
+    "url": "https://docs.expo.dev/versions/latest/sdk/camera/",
+    "reason": "Prefer this for a small Expo proof of concept."
+  },
+  {
+    "name": "FlashList",
+    "url": "https://shopify.github.io/flash-list/",
+    "reason": "Measure cell recycling with a representative product fixture."
+  },
+  {
+    "name": "React Native Testing Library",
+    "url": "https://callstack.github.io/react-native-testing-library/",
+    "reason": "Test the manual product lookup with fake scan results."
+  }
+]
